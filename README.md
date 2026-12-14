@@ -20,6 +20,16 @@ Her uygulama kendi klasöründedir; sayfalar düz HTML'dir (Türkçe + İngilizc
 | Kullanım Koşulları | https://abdullahcetin09.github.io/privacy-policy/el-feneri/terms.html | Mağaza açıklamasında bağlantı olarak (isteğe bağlı) |
 | Destek e-postası | info@dijitalsafe.com | Store listing contact details → Email (zorunlu) |
 
+## VaultFlow (`com.dijitalsafe.vaultflow`)
+
+| Sayfa | Adres | Play Console'da nereye |
+|---|---|---|
+| Gizlilik Politikası | https://abdullahcetin09.github.io/privacy-policy/vaultflow/privacy-policy.html | App content → Privacy policy (zorunlu) |
+| Uygulama ana sayfası | https://abdullahcetin09.github.io/privacy-policy/vaultflow/ | Store listing contact details → Website (isteğe bağlı) |
+| Veri Silme | https://abdullahcetin09.github.io/privacy-policy/vaultflow/data-deletion.html | Data safety (isteğe bağlı; hesap ve sunucu yok) |
+| Kullanım Koşulları | https://abdullahcetin09.github.io/privacy-policy/vaultflow/terms.html | Mağaza açıklamasında bağlantı (isteğe bağlı) |
+| Destek e-postası | info@dijitalsafe.com | Store listing contact details → Email (zorunlu) |
+
 ## Yeni uygulama eklemek
 
 `el-feneri/` klasörünü kopyala, uygulamaya göre metinleri ve izin tablosunu güncelle, kök `index.html` listesine bir kart ekle.
